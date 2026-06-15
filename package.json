@@ -1,0 +1,19 @@
+{
+  "name": "linglung",
+  "version": "1.0.0",
+  "description": "A Node.js Discord bot project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.2"
+  }
+}
